@@ -357,7 +357,6 @@ jobs:
             mingw-w64-x86_64-libsndfile
             mingw-w64-x86_64-flac
             mingw-w64-x86_64-fftw
-            mingw-w64-x86_64-libusb
             mingw-w64-x86_64-python-lxml
             mingw-w64-x86_64-nsis
 
