@@ -1532,7 +1532,7 @@ void VCSlider::slotInputValueChanged(quint8 id, uchar value)
                     break;
                 }
             }
-            setValue(scaledValue, true, false);
+            setValue(scaledValue, true, true);
             m_lastInputValue = scaledValue;
         break;
         case INPUT_SLIDER_RESET_ID:
